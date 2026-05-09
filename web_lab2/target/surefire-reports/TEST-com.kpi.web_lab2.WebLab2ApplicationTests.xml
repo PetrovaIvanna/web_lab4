@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.kpi.web_lab2.WebLab2ApplicationTests" time="4.27" tests="1" errors="0" skipped="0" failures="0" flakes="0">
+  <properties>
+    <property name="java.specification.version" value="23"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1251"/>
+    <property name="java.class.path" value="C:\web_uni\web_lab2\target\test-classes;C:\web_uni\web_lab2\target\classes;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter-webmvc\4.0.5\spring-boot-starter-webmvc-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter\4.0.5\spring-boot-starter-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter-logging\4.0.5\spring-boot-starter-logging-4.0.5.jar;C:\Users\Алмин2\.m2\repository\ch\qos\logback\logback-classic\1.5.32\logback-classic-1.5.32.jar;C:\Users\Алмин2\.m2\repository\ch\qos\logback\logback-core\1.5.32\logback-core-1.5.32.jar;C:\Users\Алмин2\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.25.3\log4j-to-slf4j-2.25.3.jar;C:\Users\Алмин2\.m2\repository\org\apache\logging\log4j\log4j-api\2.25.3\log4j-api-2.25.3.jar;C:\Users\Алмин2\.m2\repository\org\slf4j\jul-to-slf4j\2.0.17\jul-to-slf4j-2.0.17.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\4.0.5\spring-boot-autoconfigure-4.0.5.jar;C:\Users\Алмин2\.m2\repository\jakarta\annotation\jakarta.annotation-api\3.0.0\jakarta.annotation-api-3.0.0.jar;C:\Users\Алмин2\.m2\repository\org\yaml\snakeyaml\2.5\snakeyaml-2.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter-jackson\4.0.5\spring-boot-starter-jackson-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-jackson\4.0.5\spring-boot-jackson-4.0.5.jar;C:\Users\Алмин2\.m2\repository\tools\jackson\core\jackson-databind\3.1.0\jackson-databind-3.1.0.jar;C:\Users\Алмин2\.m2\repository\tools\jackson\core\jackson-core\3.1.0\jackson-core-3.1.0.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\4.0.5\spring-boot-starter-tomcat-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat-runtime\4.0.5\spring-boot-starter-tomcat-runtime-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\11.0.20\tomcat-embed-core-11.0.20.jar;C:\Users\Алмин2\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\11.0.20\tomcat-embed-el-11.0.20.jar;C:\Users\Алмин2\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\11.0.20\tomcat-embed-websocket-11.0.20.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-tomcat\4.0.5\spring-boot-tomcat-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-http-converter\4.0.5\spring-boot-http-converter-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot\4.0.5\spring-boot-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\spring-context\7.0.6\spring-context-7.0.6.jar;C:\Users\Алмин2\.m2\repository\org\springframework\spring-web\7.0.6\spring-web-7.0.6.jar;C:\Users\Алмин2\.m2\repository\io\micrometer\micrometer-observation\1.16.4\micrometer-observation-1.16.4.jar;C:\Users\Алмин2\.m2\repository\io\micrometer\micrometer-commons\1.16.4\micrometer-commons-1.16.4.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-webmvc\4.0.5\spring-boot-webmvc-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-servlet\4.0.5\spring-boot-servlet-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\spring-webmvc\7.0.6\spring-webmvc-7.0.6.jar;C:\Users\Алмин2\.m2\repository\org\springframework\spring-expression\7.0.6\spring-expression-7.0.6.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter-webmvc-test\4.0.5\spring-boot-starter-webmvc-test-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter-jackson-test\4.0.5\spring-boot-starter-jackson-test-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter-test\4.0.5\spring-boot-starter-test-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-test\4.0.5\spring-boot-test-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-test-autoconfigure\4.0.5\spring-boot-test-autoconfigure-4.0.5.jar;C:\Users\Алмин2\.m2\repository\com\jayway\jsonpath\json-path\2.10.0\json-path-2.10.0.jar;C:\Users\Алмин2\.m2\repository\org\slf4j\slf4j-api\2.0.17\slf4j-api-2.0.17.jar;C:\Users\Алмин2\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.4\jakarta.xml.bind-api-4.0.4.jar;C:\Users\Алмин2\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.4\jakarta.activation-api-2.1.4.jar;C:\Users\Алмин2\.m2\repository\net\minidev\json-smart\2.6.0\json-smart-2.6.0.jar;C:\Users\Алмин2\.m2\repository\net\minidev\accessors-smart\2.6.0\accessors-smart-2.6.0.jar;C:\Users\Алмин2\.m2\repository\org\ow2\asm\asm\9.7.1\asm-9.7.1.jar;C:\Users\Алмин2\.m2\repository\org\assertj\assertj-core\3.27.7\assertj-core-3.27.7.jar;C:\Users\Алмин2\.m2\repository\net\bytebuddy\byte-buddy\1.17.8\byte-buddy-1.17.8.jar;C:\Users\Алмин2\.m2\repository\org\awaitility\awaitility\4.3.0\awaitility-4.3.0.jar;C:\Users\Алмин2\.m2\repository\org\hamcrest\hamcrest\3.0\hamcrest-3.0.jar;C:\Users\Алмин2\.m2\repository\org\junit\jupiter\junit-jupiter\6.0.3\junit-jupiter-6.0.3.jar;C:\Users\Алмин2\.m2\repository\org\junit\jupiter\junit-jupiter-api\6.0.3\junit-jupiter-api-6.0.3.jar;C:\Users\Алмин2\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Алмин2\.m2\repository\org\junit\platform\junit-platform-commons\6.0.3\junit-platform-commons-6.0.3.jar;C:\Users\Алмин2\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Алмин2\.m2\repository\org\junit\jupiter\junit-jupiter-params\6.0.3\junit-jupiter-params-6.0.3.jar;C:\Users\Алмин2\.m2\repository\org\junit\jupiter\junit-jupiter-engine\6.0.3\junit-jupiter-engine-6.0.3.jar;C:\Users\Алмин2\.m2\repository\org\junit\platform\junit-platform-engine\6.0.3\junit-platform-engine-6.0.3.jar;C:\Users\Алмин2\.m2\repository\org\mockito\mockito-core\5.20.0\mockito-core-5.20.0.jar;C:\Users\Алмин2\.m2\repository\net\bytebuddy\byte-buddy-agent\1.17.8\byte-buddy-agent-1.17.8.jar;C:\Users\Алмин2\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\Алмин2\.m2\repository\org\mockito\mockito-junit-jupiter\5.20.0\mockito-junit-jupiter-5.20.0.jar;C:\Users\Алмин2\.m2\repository\org\skyscreamer\jsonassert\1.5.3\jsonassert-1.5.3.jar;C:\Users\Алмин2\.m2\repository\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;C:\Users\Алмин2\.m2\repository\org\springframework\spring-core\7.0.6\spring-core-7.0.6.jar;C:\Users\Алмин2\.m2\repository\commons-logging\commons-logging\1.3.6\commons-logging-1.3.6.jar;C:\Users\Алмин2\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\Алмин2\.m2\repository\org\springframework\spring-test\7.0.6\spring-test-7.0.6.jar;C:\Users\Алмин2\.m2\repository\org\xmlunit\xmlunit-core\2.10.4\xmlunit-core-2.10.4.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-webmvc-test\4.0.5\spring-boot-webmvc-test-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-web-server\4.0.5\spring-boot-web-server-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-resttestclient\4.0.5\spring-boot-resttestclient-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter-oauth2-client\4.0.5\spring-boot-starter-oauth2-client-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-security-oauth2-client\4.0.5\spring-boot-security-oauth2-client-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\security\spring-security-oauth2-client\7.0.4\spring-security-oauth2-client-7.0.4.jar;C:\Users\Алмин2\.m2\repository\com\nimbusds\oauth2-oidc-sdk\11.26.1\oauth2-oidc-sdk-11.26.1.jar;C:\Users\Алмин2\.m2\repository\com\nimbusds\content-type\2.3\content-type-2.3.jar;C:\Users\Алмин2\.m2\repository\com\nimbusds\lang-tag\1.7\lang-tag-1.7.jar;C:\Users\Алмин2\.m2\repository\org\springframework\security\spring-security-oauth2-jose\7.0.4\spring-security-oauth2-jose-7.0.4.jar;C:\Users\Алмин2\.m2\repository\org\springframework\security\spring-security-core\7.0.4\spring-security-core-7.0.4.jar;C:\Users\Алмин2\.m2\repository\org\springframework\security\spring-security-crypto\7.0.4\spring-security-crypto-7.0.4.jar;C:\Users\Алмин2\.m2\repository\org\springframework\security\spring-security-oauth2-core\7.0.4\spring-security-oauth2-core-7.0.4.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter-security\4.0.5\spring-boot-starter-security-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-security\4.0.5\spring-boot-security-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\security\spring-security-config\7.0.4\spring-security-config-7.0.4.jar;C:\Users\Алмин2\.m2\repository\org\springframework\security\spring-security-web\7.0.4\spring-security-web-7.0.4.jar;C:\Users\Алмин2\.m2\repository\org\springframework\spring-aop\7.0.6\spring-aop-7.0.6.jar;C:\Users\Алмин2\.m2\repository\org\springframework\spring-beans\7.0.6\spring-beans-7.0.6.jar;C:\Users\Алмин2\.m2\repository\com\nimbusds\nimbus-jose-jwt\9.37.2\nimbus-jose-jwt-9.37.2.jar;C:\Users\Алмин2\.m2\repository\com\github\stephenc\jcip\jcip-annotations\1.0-1\jcip-annotations-1.0-1.jar;C:\Users\Алмин2\.m2\repository\io\jsonwebtoken\jjwt-api\0.11.5\jjwt-api-0.11.5.jar;C:\Users\Алмин2\.m2\repository\io\jsonwebtoken\jjwt-impl\0.11.5\jjwt-impl-0.11.5.jar;C:\Users\Алмин2\.m2\repository\io\jsonwebtoken\jjwt-jackson\0.11.5\jjwt-jackson-0.11.5.jar;C:\Users\Алмин2\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.21.2\jackson-databind-2.21.2.jar;C:\Users\Алмин2\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.21\jackson-annotations-2.21.jar;C:\Users\Алмин2\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.21.2\jackson-core-2.21.2.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter-websocket\4.0.5\spring-boot-starter-websocket-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-websocket\4.0.5\spring-boot-websocket-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\spring-messaging\7.0.6\spring-messaging-7.0.6.jar;C:\Users\Алмин2\.m2\repository\org\springframework\spring-websocket\7.0.6\spring-websocket-7.0.6.jar;C:\Users\Алмин2\.m2\repository\com\google\protobuf\protobuf-java\3.25.1\protobuf-java-3.25.1.jar;C:\Users\Алмин2\.m2\repository\org\json\json\20231013\json-20231013.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Europe/Berlin"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="23"/>
+    <property name="APPLICATION_NAME" value="web_lab2"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="RU"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-23\bin"/>
+    <property name="sun.java.command" value="C:\Users\Алмин2\AppData\Local\Temp\surefire16777412691116972715\surefirebooter-20260509161803379_3.jar C:\Users\Алмин2\AppData\Local\Temp\surefire16777412691116972715 2026-05-09T16-18-02_859-jvmRun1 surefire-20260509161803379_1tmp surefire_0-20260509161803379_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\web_uni\web_lab2\target\test-classes;C:\web_uni\web_lab2\target\classes;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter-webmvc\4.0.5\spring-boot-starter-webmvc-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter\4.0.5\spring-boot-starter-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter-logging\4.0.5\spring-boot-starter-logging-4.0.5.jar;C:\Users\Алмин2\.m2\repository\ch\qos\logback\logback-classic\1.5.32\logback-classic-1.5.32.jar;C:\Users\Алмин2\.m2\repository\ch\qos\logback\logback-core\1.5.32\logback-core-1.5.32.jar;C:\Users\Алмин2\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.25.3\log4j-to-slf4j-2.25.3.jar;C:\Users\Алмин2\.m2\repository\org\apache\logging\log4j\log4j-api\2.25.3\log4j-api-2.25.3.jar;C:\Users\Алмин2\.m2\repository\org\slf4j\jul-to-slf4j\2.0.17\jul-to-slf4j-2.0.17.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\4.0.5\spring-boot-autoconfigure-4.0.5.jar;C:\Users\Алмин2\.m2\repository\jakarta\annotation\jakarta.annotation-api\3.0.0\jakarta.annotation-api-3.0.0.jar;C:\Users\Алмин2\.m2\repository\org\yaml\snakeyaml\2.5\snakeyaml-2.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter-jackson\4.0.5\spring-boot-starter-jackson-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-jackson\4.0.5\spring-boot-jackson-4.0.5.jar;C:\Users\Алмин2\.m2\repository\tools\jackson\core\jackson-databind\3.1.0\jackson-databind-3.1.0.jar;C:\Users\Алмин2\.m2\repository\tools\jackson\core\jackson-core\3.1.0\jackson-core-3.1.0.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\4.0.5\spring-boot-starter-tomcat-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat-runtime\4.0.5\spring-boot-starter-tomcat-runtime-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\11.0.20\tomcat-embed-core-11.0.20.jar;C:\Users\Алмин2\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\11.0.20\tomcat-embed-el-11.0.20.jar;C:\Users\Алмин2\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\11.0.20\tomcat-embed-websocket-11.0.20.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-tomcat\4.0.5\spring-boot-tomcat-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-http-converter\4.0.5\spring-boot-http-converter-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot\4.0.5\spring-boot-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\spring-context\7.0.6\spring-context-7.0.6.jar;C:\Users\Алмин2\.m2\repository\org\springframework\spring-web\7.0.6\spring-web-7.0.6.jar;C:\Users\Алмин2\.m2\repository\io\micrometer\micrometer-observation\1.16.4\micrometer-observation-1.16.4.jar;C:\Users\Алмин2\.m2\repository\io\micrometer\micrometer-commons\1.16.4\micrometer-commons-1.16.4.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-webmvc\4.0.5\spring-boot-webmvc-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-servlet\4.0.5\spring-boot-servlet-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\spring-webmvc\7.0.6\spring-webmvc-7.0.6.jar;C:\Users\Алмин2\.m2\repository\org\springframework\spring-expression\7.0.6\spring-expression-7.0.6.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter-webmvc-test\4.0.5\spring-boot-starter-webmvc-test-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter-jackson-test\4.0.5\spring-boot-starter-jackson-test-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter-test\4.0.5\spring-boot-starter-test-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-test\4.0.5\spring-boot-test-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-test-autoconfigure\4.0.5\spring-boot-test-autoconfigure-4.0.5.jar;C:\Users\Алмин2\.m2\repository\com\jayway\jsonpath\json-path\2.10.0\json-path-2.10.0.jar;C:\Users\Алмин2\.m2\repository\org\slf4j\slf4j-api\2.0.17\slf4j-api-2.0.17.jar;C:\Users\Алмин2\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.4\jakarta.xml.bind-api-4.0.4.jar;C:\Users\Алмин2\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.4\jakarta.activation-api-2.1.4.jar;C:\Users\Алмин2\.m2\repository\net\minidev\json-smart\2.6.0\json-smart-2.6.0.jar;C:\Users\Алмин2\.m2\repository\net\minidev\accessors-smart\2.6.0\accessors-smart-2.6.0.jar;C:\Users\Алмин2\.m2\repository\org\ow2\asm\asm\9.7.1\asm-9.7.1.jar;C:\Users\Алмин2\.m2\repository\org\assertj\assertj-core\3.27.7\assertj-core-3.27.7.jar;C:\Users\Алмин2\.m2\repository\net\bytebuddy\byte-buddy\1.17.8\byte-buddy-1.17.8.jar;C:\Users\Алмин2\.m2\repository\org\awaitility\awaitility\4.3.0\awaitility-4.3.0.jar;C:\Users\Алмин2\.m2\repository\org\hamcrest\hamcrest\3.0\hamcrest-3.0.jar;C:\Users\Алмин2\.m2\repository\org\junit\jupiter\junit-jupiter\6.0.3\junit-jupiter-6.0.3.jar;C:\Users\Алмин2\.m2\repository\org\junit\jupiter\junit-jupiter-api\6.0.3\junit-jupiter-api-6.0.3.jar;C:\Users\Алмин2\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Алмин2\.m2\repository\org\junit\platform\junit-platform-commons\6.0.3\junit-platform-commons-6.0.3.jar;C:\Users\Алмин2\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Алмин2\.m2\repository\org\junit\jupiter\junit-jupiter-params\6.0.3\junit-jupiter-params-6.0.3.jar;C:\Users\Алмин2\.m2\repository\org\junit\jupiter\junit-jupiter-engine\6.0.3\junit-jupiter-engine-6.0.3.jar;C:\Users\Алмин2\.m2\repository\org\junit\platform\junit-platform-engine\6.0.3\junit-platform-engine-6.0.3.jar;C:\Users\Алмин2\.m2\repository\org\mockito\mockito-core\5.20.0\mockito-core-5.20.0.jar;C:\Users\Алмин2\.m2\repository\net\bytebuddy\byte-buddy-agent\1.17.8\byte-buddy-agent-1.17.8.jar;C:\Users\Алмин2\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\Алмин2\.m2\repository\org\mockito\mockito-junit-jupiter\5.20.0\mockito-junit-jupiter-5.20.0.jar;C:\Users\Алмин2\.m2\repository\org\skyscreamer\jsonassert\1.5.3\jsonassert-1.5.3.jar;C:\Users\Алмин2\.m2\repository\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;C:\Users\Алмин2\.m2\repository\org\springframework\spring-core\7.0.6\spring-core-7.0.6.jar;C:\Users\Алмин2\.m2\repository\commons-logging\commons-logging\1.3.6\commons-logging-1.3.6.jar;C:\Users\Алмин2\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\Алмин2\.m2\repository\org\springframework\spring-test\7.0.6\spring-test-7.0.6.jar;C:\Users\Алмин2\.m2\repository\org\xmlunit\xmlunit-core\2.10.4\xmlunit-core-2.10.4.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-webmvc-test\4.0.5\spring-boot-webmvc-test-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-web-server\4.0.5\spring-boot-web-server-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-resttestclient\4.0.5\spring-boot-resttestclient-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter-oauth2-client\4.0.5\spring-boot-starter-oauth2-client-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-security-oauth2-client\4.0.5\spring-boot-security-oauth2-client-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\security\spring-security-oauth2-client\7.0.4\spring-security-oauth2-client-7.0.4.jar;C:\Users\Алмин2\.m2\repository\com\nimbusds\oauth2-oidc-sdk\11.26.1\oauth2-oidc-sdk-11.26.1.jar;C:\Users\Алмин2\.m2\repository\com\nimbusds\content-type\2.3\content-type-2.3.jar;C:\Users\Алмин2\.m2\repository\com\nimbusds\lang-tag\1.7\lang-tag-1.7.jar;C:\Users\Алмин2\.m2\repository\org\springframework\security\spring-security-oauth2-jose\7.0.4\spring-security-oauth2-jose-7.0.4.jar;C:\Users\Алмин2\.m2\repository\org\springframework\security\spring-security-core\7.0.4\spring-security-core-7.0.4.jar;C:\Users\Алмин2\.m2\repository\org\springframework\security\spring-security-crypto\7.0.4\spring-security-crypto-7.0.4.jar;C:\Users\Алмин2\.m2\repository\org\springframework\security\spring-security-oauth2-core\7.0.4\spring-security-oauth2-core-7.0.4.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter-security\4.0.5\spring-boot-starter-security-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-security\4.0.5\spring-boot-security-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\security\spring-security-config\7.0.4\spring-security-config-7.0.4.jar;C:\Users\Алмин2\.m2\repository\org\springframework\security\spring-security-web\7.0.4\spring-security-web-7.0.4.jar;C:\Users\Алмин2\.m2\repository\org\springframework\spring-aop\7.0.6\spring-aop-7.0.6.jar;C:\Users\Алмин2\.m2\repository\org\springframework\spring-beans\7.0.6\spring-beans-7.0.6.jar;C:\Users\Алмин2\.m2\repository\com\nimbusds\nimbus-jose-jwt\9.37.2\nimbus-jose-jwt-9.37.2.jar;C:\Users\Алмин2\.m2\repository\com\github\stephenc\jcip\jcip-annotations\1.0-1\jcip-annotations-1.0-1.jar;C:\Users\Алмин2\.m2\repository\io\jsonwebtoken\jjwt-api\0.11.5\jjwt-api-0.11.5.jar;C:\Users\Алмин2\.m2\repository\io\jsonwebtoken\jjwt-impl\0.11.5\jjwt-impl-0.11.5.jar;C:\Users\Алмин2\.m2\repository\io\jsonwebtoken\jjwt-jackson\0.11.5\jjwt-jackson-0.11.5.jar;C:\Users\Алмин2\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.21.2\jackson-databind-2.21.2.jar;C:\Users\Алмин2\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.21\jackson-annotations-2.21.jar;C:\Users\Алмин2\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.21.2\jackson-core-2.21.2.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-starter-websocket\4.0.5\spring-boot-starter-websocket-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\boot\spring-boot-websocket\4.0.5\spring-boot-websocket-4.0.5.jar;C:\Users\Алмин2\.m2\repository\org\springframework\spring-messaging\7.0.6\spring-messaging-7.0.6.jar;C:\Users\Алмин2\.m2\repository\org\springframework\spring-websocket\7.0.6\spring-websocket-7.0.6.jar;C:\Users\Алмин2\.m2\repository\com\google\protobuf\protobuf-java\3.25.1\protobuf-java-3.25.1.jar;C:\Users\Алмин2\.m2\repository\org\json\json\20231013\json-20231013.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Алмин2"/>
+    <property name="user.language" value="ru"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-10-15"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-23"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\web_uni\web_lab2"/>
+    <property name="style.color" value="always"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="FILE_LOG_CHARSET" value="UTF-8"/>
+    <property name="java.awt.headless" value="true"/>
+    <property name="surefire.real.class.path" value="C:\Users\Алмин2\AppData\Local\Temp\surefire16777412691116972715\surefirebooter-20260509161803379_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="23.0.1+11-39"/>
+    <property name="user.name" value="Алмин2"/>
+    <property name="stdout.encoding" value="Cp1251"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\Алмин2\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\2AEEA~1\AppData\Local\Temp\"/>
+    <property name="java.version" value="23.0.1"/>
+    <property name="user.dir" value="C:\web_uni\web_lab2"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="PID" value="14424"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="CONSOLE_LOG_CHARSET" value="windows-1251"/>
+    <property name="native.encoding" value="Cp1251"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-23\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:/Users/Алмин2/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_23.0.2.v20250131-0604/jre/bin/server;C:/Users/Алмин2/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_23.0.2.v20250131-0604/jre/bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Intel\Shared Libraries\redist\intel64_win\compiler;C:\ProgramData\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\Program Files\Common Files\Autodesk Shared\;C:\Program Files (x86)\Autodesk\Backburner\;C:\Program Files\dotnet\;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\ProgramData\DockerDesktop\version-bin;C:\Program Files\Python\Scripts\;C:\Program Files\Python\;C:\Users\Алмин2\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\Алмин2\AppData\Local\Programs\Python\Python313\;C:\Users\Алмин2\AppData\Local\Programs\Python\Launcher\;C:\Program Files\Apache\Maven\apache-maven-3.9.9\bin;C:\Program Files\Apache\Maven\apache-maven-3.9.9\bin;C:\Users\Алмин2\AppData\Local\Microsoft\WindowsApps;C:\Users\Алмин2\.dotnet\tools;C:\Users\Алмин2\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Алмин2\AppData\Roaming\npm;C:\Gradle\gradle-8.10\bin;C:\Program Files\Java\jdk-23\bin;;C:\Users\Алмин2\Desktop;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1251"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="23.0.1+11-39"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="67.0"/>
+    <property name="LOGGED_APPLICATION_NAME" value="[web_lab2] "/>
+  </properties>
+  <testcase name="contextLoads" classname="com.kpi.web_lab2.WebLab2ApplicationTests" time="0.833">
+    <system-out><![CDATA[16:18:04.698 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.kpi.web_lab2.WebLab2ApplicationTests]: WebLab2ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+16:18:04.896 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.kpi.web_lab2.WebLab2Application for test class com.kpi.web_lab2.WebLab2ApplicationTests
+16:18:04.999 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.kpi.web_lab2.WebLab2ApplicationTests]: WebLab2ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+16:18:05.002 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.kpi.web_lab2.WebLab2Application for test class com.kpi.web_lab2.WebLab2ApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.5)
+
+2026-05-09T16:18:05.392+02:00  WARN 14424 --- [web_lab2] [           main] ory$DuplicateJsonObjectContextCustomizer : 
+
+Found multiple occurrences of org.json.JSONObject on the class path:
+
+	jar:file:/C:/Users/%d0%90%d0%bb%d0%bc%d0%b8%d0%bd2/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar!/org/json/JSONObject.class
+	jar:file:/C:/Users/%d0%90%d0%bb%d0%bc%d0%b8%d0%bd2/.m2/repository/org/json/json/20231013/json-20231013.jar!/org/json/JSONObject.class
+
+You may wish to exclude one of them to ensure predictable runtime behavior
+
+2026-05-09T16:18:05.412+02:00  INFO 14424 --- [web_lab2] [           main] c.kpi.web_lab2.WebLab2ApplicationTests   : Starting WebLab2ApplicationTests using Java 23.0.1 with PID 14424 (started by �����2 in C:\web_uni\web_lab2)
+2026-05-09T16:18:05.414+02:00  INFO 14424 --- [web_lab2] [           main] c.kpi.web_lab2.WebLab2ApplicationTests   : No active profile set, falling back to 1 default profile: "default"
+2026-05-09T16:18:07.505+02:00  INFO 14424 --- [web_lab2] [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-05-09T16:18:07.834+02:00  INFO 14424 --- [web_lab2] [           main] c.kpi.web_lab2.WebLab2ApplicationTests   : Started WebLab2ApplicationTests in 2.756 seconds (process running for 4.344)
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.49000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.48000000
+[Binance] Received ETHUSDT: 2313.47000000
+[Binance] Received ETHUSDT: 2313.47000000
+[Binance] Received ETHUSDT: 2313.47000000
+[Binance] Received ETHUSDT: 2313.47000000
+[Binance] Received ETHUSDT: 2313.47000000
+[Binance] Received ETHUSDT: 2313.47000000
+[Binance] Received ETHUSDT: 2313.47000000
+[Binance] Received ETHUSDT: 2313.47000000
+[Binance] Received ETHUSDT: 2313.47000000
+[Binance] Received ETHUSDT: 2313.46000000
+[Binance] Received ETHUSDT: 2313.46000000
+[Binance] Received ETHUSDT: 2313.46000000
+[Binance] Received ETHUSDT: 2313.46000000
+[Binance] Received ETHUSDT: 2313.46000000
+[Binance] Received ETHUSDT: 2313.46000000
+[Binance] Received ETHUSDT: 2313.46000000
+[Binance] Received ETHUSDT: 2313.46000000
+[Binance] Received ETHUSDT: 2313.46000000
+[Binance] Received ETHUSDT: 2313.46000000
+[Binance] Received ETHUSDT: 2313.46000000
+[Binance] Received ETHUSDT: 2313.46000000
+[Binance] Received ETHUSDT: 2313.46000000
+[Binance] Received ETHUSDT: 2313.46000000
+[Binance] Received ETHUSDT: 2313.46000000
+[Binance] Received ETHUSDT: 2313.45000000
+[Binance] Received ETHUSDT: 2313.44000000
+[Binance] Received ETHUSDT: 2313.44000000
+[Binance] Received ETHUSDT: 2313.43000000
+[Binance] Received ETHUSDT: 2313.43000000
+[Binance] Received ETHUSDT: 2313.43000000
+[Binance] Received ETHUSDT: 2313.43000000
+[Binance] Received ETHUSDT: 2313.43000000
+[Binance] Received ETHUSDT: 2313.43000000
+[Binance] Received ETHUSDT: 2313.43000000
+[Binance] Received ETHUSDT: 2313.43000000
+[Binance] Received ETHUSDT: 2313.43000000
+[Binance] Received ETHUSDT: 2313.43000000
+[Binance] Received ETHUSDT: 2313.43000000
+[Binance] Received ETHUSDT: 2313.43000000
+[Binance] Received ETHUSDT: 2313.43000000
+[Binance] Received ETHUSDT: 2313.43000000
+[Binance] Received ETHUSDT: 2313.43000000
+[Binance] Received ETHUSDT: 2313.43000000
+[Binance] Received ETHUSDT: 2313.43000000
+[Binance] Received BTCUSDT: 80383.87000000
+[Binance] Received ETHUSDT: 2313.42000000
+[Binance] Received ETHUSDT: 2313.42000000
+[Binance] Received ETHUSDT: 2313.42000000
+[Binance] Received ETHUSDT: 2313.42000000
+[Binance] Received ETHUSDT: 2313.42000000
+[Binance] Received ETHUSDT: 2313.42000000
+[Binance] Received ETHUSDT: 2313.42000000
+[Binance] Received ETHUSDT: 2313.42000000
+[Binance] Received ETHUSDT: 2313.42000000
+[Binance] Received ETHUSDT: 2313.42000000
+[Binance] Received ETHUSDT: 2313.42000000
+[Binance] Received ETHUSDT: 2313.42000000
+[Binance] Received ETHUSDT: 2313.42000000
+[Binance] Received ETHUSDT: 2313.42000000
+[Binance] Received ETHUSDT: 2313.42000000
+[Binance] Received ETHUSDT: 2313.42000000
+[Binance] Received ETHUSDT: 2313.42000000
+[Binance] Received ETHUSDT: 2313.42000000
+[Binance] Received ETHUSDT: 2313.42000000
+[Binance] Received ETHUSDT: 2313.41000000
+[Binance] Received ETHUSDT: 2313.41000000
+[Binance] Received ETHUSDT: 2313.41000000
+[Binance] Received ETHUSDT: 2313.41000000
+[Binance] Received ETHUSDT: 2313.41000000
+[Binance] Received ETHUSDT: 2313.41000000
+[Binance] Received ETHUSDT: 2313.41000000
+[Binance] Received ETHUSDT: 2313.41000000
+[Binance] Received ETHUSDT: 2313.41000000
+[Binance] Received ETHUSDT: 2313.41000000
+[Binance] Received ETHUSDT: 2313.41000000
+[Binance] Received ETHUSDT: 2313.41000000
+[Binance] Received ETHUSDT: 2313.41000000
+[Binance] Received ETHUSDT: 2313.40000000
+[Binance] Received ETHUSDT: 2313.40000000
+[Binance] Received ETHUSDT: 2313.40000000
+[Binance] Received ETHUSDT: 2313.40000000
+[Binance] Received ETHUSDT: 2313.39000000
+[Binance] Received ETHUSDT: 2313.39000000
+[Binance] Received ETHUSDT: 2313.39000000
+[Binance] Received ETHUSDT: 2313.39000000
+[Binance] Received ETHUSDT: 2313.39000000
+[Binance] Received ETHUSDT: 2313.39000000
+[Binance] Received ETHUSDT: 2313.38000000
+[Binance] Received ETHUSDT: 2313.38000000
+[Binance] Received ETHUSDT: 2313.38000000
+[Binance] Received ETHUSDT: 2313.38000000
+[Binance] Received ETHUSDT: 2313.38000000
+[Binance] Received ETHUSDT: 2313.38000000
+[Binance] Received ETHUSDT: 2313.37000000
+[Binance] Received ETHUSDT: 2313.37000000
+[Binance] Received ETHUSDT: 2313.37000000
+[Binance] Received ETHUSDT: 2313.37000000
+[Binance] Received ETHUSDT: 2313.37000000
+[Binance] Received ETHUSDT: 2313.37000000
+[Binance] Received ETHUSDT: 2313.37000000
+[Binance] Received ETHUSDT: 2313.37000000
+[Binance] Received ETHUSDT: 2313.37000000
+[Binance] Received ETHUSDT: 2313.37000000
+[Binance] Received ETHUSDT: 2313.37000000
+[Binance] Received ETHUSDT: 2313.37000000
+[Binance] Received ETHUSDT: 2313.37000000
+[Binance] Received ETHUSDT: 2313.37000000
+[Binance] Received ETHUSDT: 2313.37000000
+[Binance] Received ETHUSDT: 2313.36000000
+[Binance] Received ETHUSDT: 2313.36000000
+[Binance] Received ETHUSDT: 2313.36000000
+[Binance] Received ETHUSDT: 2313.36000000
+]]></system-out>
+    <system-err><![CDATA[Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\Àëìèí2\.m2\repository\net\bytebuddy\byte-buddy-agent\1.17.8\byte-buddy-agent-1.17.8.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+  </testcase>
+</testsuite>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Web Lab 4</title>
+<script
+	src="https://cdn.jsdelivr.net/npm/protobufjs@7.2.5/dist/protobuf.min.js"></script>
+</head>
+<body>
+
+	<h2>Web Lab 4</h2>
+	<h3>Petrova KP-31</h3>
+
+	<button onclick="login()">1. Login</button>
+	<button onclick="connectWS()">2. Connect WebSocket</button>
+	<button onclick="getUserInfo()">3. Get User Info</button>
+	<br>
+	<br>
+
+	<button onclick="subscribe('BTCUSDT')">Subscribe BTC</button>
+	<button onclick="subscribe('ETHUSDT')">Subscribe ETH</button>
+	<br>
+	<br>
+
+	<p>
+		WS Status: <b id="status">Disconnected</b>
+	</p>
+	<p>
+		BTCUSDT Price: <b id="BTCUSDT-price"></b>
+	</p>
+	<p>
+		ETHUSDT Price: <b id="ETHUSDT-price"></b>
+	</p>
+
+	<p>Log:</p>
+	<pre id="result">Waiting for action...</pre>
+
+	<script>
+        let ws;
+        let CryptoUpdateType;
+        const previousPrices = {}; // Object to store previous prices for color coding
+
+        // Parse Protobuf
+        const protoDefinition = `
+            syntax = "proto3";
+            message CryptoUpdate {
+                string symbol = 1;
+                string price = 2;
+            }
+        `;
+        const root = protobuf.parse(protoDefinition).root;
+        CryptoUpdateType = root.lookupType("CryptoUpdate");
+
+        function login() {
+            document.getElementById('result').innerText = "Redirecting...";
+            window.location.href = '/oauth2/authorization/casdoor';
+        }
+
+        function getCookie(name) {
+            const value = `; ${document.cookie}`;
+            const parts = value.split(`; ${name}=`);
+            if (parts.length === 2) return parts.pop().split(';').shift();
+            return null;
+        }
+
+        async function getUserInfo() {
+            const token = getCookie('jwt_token');
+            
+            if (!token) {
+                document.getElementById('result').innerText = 'Error: Token not found. Please login first.';
+                return;
+            }
+
+            try {
+                const response = await fetch('/user-info', {
+                    method: 'GET',
+                    headers: {
+                        'Authorization': `Bearer ${token}`
+                    }
+                });
+                
+                if (response.ok) {
+                    const data = await response.json();
+                    document.getElementById('result').innerText = JSON.stringify(data, null, 2);
+                } else {
+                    const errorText = await response.text();
+                    document.getElementById('result').innerText = `Error ${response.status}: ${errorText}`;
+                }
+            } catch (error) {
+                document.getElementById('result').innerText = 'Network error: ' + error;
+            }
+        }
+
+        function connectWS() {
+            const token = getCookie('jwt_token');
+            
+            if (!token) {
+                document.getElementById('result').innerText = 'Error: Token not found. Please login first.';
+                return;
+            }
+
+            document.getElementById('result').innerText = "Connecting...";
+
+            const wsUrl = `wss://${window.location.host}/coins?token=${token}`;
+            ws = new WebSocket(wsUrl);
+            ws.binaryType = 'arraybuffer'; 
+
+            ws.onopen = function() {
+                document.getElementById('status').innerText = "Connected";
+                document.getElementById('status').style.color = "green";
+                document.getElementById('result').innerText = "WebSocket connected successfully.";
+            };
+
+            ws.onmessage = function(event) {
+                try {
+                    const buffer = new Uint8Array(event.data);
+                    const decodedMessage = CryptoUpdateType.decode(buffer);
+                    
+                    const symbol = decodedMessage.symbol;
+                    const newPrice = parseFloat(decodedMessage.price);
+                    
+                    updatePriceUI(symbol, newPrice);
+                } catch (error) {
+                    console.error("Failed to decode Protobuf:", error);
+                }
+            };
+
+            ws.onclose = function() {
+                document.getElementById('status').innerText = "Disconnected";
+                document.getElementById('status').style.color = "black";
+                document.getElementById('result').innerText = "WebSocket connection closed.";
+            };
+        }
+
+        function updatePriceUI(symbol, newPrice) {
+            const priceElement = document.getElementById(`${symbol}-price`);
+            if (!priceElement) return;
+
+            const oldPrice = previousPrices[symbol];
+            
+            // Color coding
+            if (oldPrice !== undefined) {
+                if (newPrice > oldPrice) {
+                    priceElement.style.color = "green";
+                } else if (newPrice < oldPrice) {
+                    priceElement.style.color = "red";
+                }
+            }
+
+            // Update text and store new price
+            priceElement.innerText = newPrice.toFixed(2);
+            previousPrices[symbol] = newPrice;
+        }
+
+        function subscribe(symbol) {
+            if (ws && ws.readyState === WebSocket.OPEN) {
+                ws.send("SUBSCRIBE " + symbol);
+                document.getElementById('result').innerText = `Subscribed to ${symbol}. Waiting for data...`;
+            } else {
+                document.getElementById('result').innerText = 'Error: Need to connect Websocket.';
+            }
+        }
+    </script>
+
+</body>
+</html>
